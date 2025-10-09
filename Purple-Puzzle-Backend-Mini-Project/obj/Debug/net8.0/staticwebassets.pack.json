@@ -5,6 +5,274 @@
       "PackagePath": "staticwebassets\\Purple-Puzzle-Backend-Mini-Project.bundle.scp.css"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\css\\nucleo-icons.css",
+      "PackagePath": "staticwebassets\\Admin\\assets\\css\\nucleo-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\css\\nucleo-svg.css",
+      "PackagePath": "staticwebassets\\Admin\\assets\\css\\nucleo-svg.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\css\\perfect-scrollbar.css",
+      "PackagePath": "staticwebassets\\Admin\\assets\\css\\perfect-scrollbar.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\css\\soft-ui-dashboard-tailwind.css",
+      "PackagePath": "staticwebassets\\Admin\\assets\\css\\soft-ui-dashboard-tailwind.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\css\\soft-ui-dashboard-tailwind.min.css",
+      "PackagePath": "staticwebassets\\Admin\\assets\\css\\soft-ui-dashboard-tailwind.min.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\css\\tooltips.css",
+      "PackagePath": "staticwebassets\\Admin\\assets\\css\\tooltips.css"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo-icons.eot",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo-icons.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo-icons.ttf",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo-icons.woff",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo-icons.woff2",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo-icons.woff2"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo.eot",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo.eot"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo.ttf",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo.ttf"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo.woff",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo.woff"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\fonts\\nucleo.woff2",
+      "PackagePath": "staticwebassets\\Admin\\assets\\fonts\\nucleo.woff2"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\apple-icon.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\apple-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\bruce-mars.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\bruce-mars.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\constructions.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\constructions.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\curved-images\\curved0.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\curved-images\\curved0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\curved-images\\curved1.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\curved-images\\curved1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\curved-images\\curved14.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\curved-images\\curved14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\curved-images\\curved6.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\curved-images\\curved6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\curved-images\\curved8.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\curved-images\\curved8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\curved-images\\white-curved.jpeg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\curved-images\\white-curved.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\down-arrow-dark.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\down-arrow-dark.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\down-arrow.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\down-arrow.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\favicon.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\home-decor-1.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\home-decor-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\home-decor-2.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\home-decor-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\home-decor-3.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\home-decor-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\illustrations\\rocket-white.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\illustrations\\rocket-white.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\ivana-square.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\ivana-square.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\ivancik.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\ivancik.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\kal-visuals-square.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\kal-visuals-square.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\logo-ct.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\logo-ct.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\logos\\mastercard.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\logos\\mastercard.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\logos\\visa.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\logos\\visa.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\marie.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\marie.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\shapes\\waves-white.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\shapes\\waves-white.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\icon-sun-cloud.png",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\icon-sun-cloud.png"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-atlassian.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-atlassian.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-invision.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-invision.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-jira.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-jira.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-slack.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-slack.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-spotify.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-spotify.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-webdev.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-webdev.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\small-logos\\logo-xd.svg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\small-logos\\logo-xd.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\team-1.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\team-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\team-2.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\team-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\team-3.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\team-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\team-4.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\team-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\img\\vr-bg.jpg",
+      "PackagePath": "staticwebassets\\Admin\\assets\\img\\vr-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\chart-1.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\chart-1.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\chart-2.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\chart-2.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\dropdown.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\dropdown.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\fixed-plugin.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\fixed-plugin.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\nav-pills.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\nav-pills.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\navbar-collapse.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\navbar-collapse.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\navbar-sticky.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\navbar-sticky.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\perfect-scrollbar.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\perfect-scrollbar.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\plugins\\Chart.extension.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\plugins\\Chart.extension.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\plugins\\chartjs.min.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\plugins\\chartjs.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\plugins\\perfect-scrollbar.min.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\plugins\\perfect-scrollbar.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\sidenav-burger.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\sidenav-burger.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\soft-ui-dashboard-tailwind.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\soft-ui-dashboard-tailwind.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\soft-ui-dashboard-tailwind.min.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\soft-ui-dashboard-tailwind.min.js"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\assets\\js\\tooltips.js",
+      "PackagePath": "staticwebassets\\Admin\\assets\\js\\tooltips.js"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\css\\bootstrap.css",
       "PackagePath": "staticwebassets\\assets\\css\\bootstrap.css"
     },
