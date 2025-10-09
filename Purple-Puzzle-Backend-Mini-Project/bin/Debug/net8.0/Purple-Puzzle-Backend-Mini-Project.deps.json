@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Purple-Puzzle-Backend-Mini-Project/1.0.0": {
+        "runtime": {
+          "Purple-Puzzle-Backend-Mini-Project.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Purple-Puzzle-Backend-Mini-Project/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Purple-Puzzle-Backend-Mini-Project.props" />
+</Project>
