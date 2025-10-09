@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "nHIu/uGO2Jrug69lVnsST2Wt/+eMoPYSxiQxs/wqn6c=",
+  "Hash": "E68MjAkf82F9xvjCjcmeisQK/czM4TYAu8lwYuzsmvU=",
   "Source": "Purple-Puzzle-Backend-Mini-Project",
   "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
   "Mode": "Default",
@@ -378,25 +378,6 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\favicon.ico"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-1-large.jpg",
-      "SourceId": "Purple-Puzzle-Backend-Mini-Project",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
-      "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/feature-work-1-large.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-1-large.jpg"
-    },
-    {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-1.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
@@ -416,12 +397,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-1.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-2-large.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-1-large.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/feature-work-2-large.jpg",
+      "RelativePath": "assets/img/feature-work-1-large.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -432,7 +413,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-2-large.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-1-large.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-2.jpg",
@@ -454,12 +435,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-2.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-3-large.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-2-large.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/feature-work-3-large.jpg",
+      "RelativePath": "assets/img/feature-work-2-large.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -470,7 +451,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-3-large.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-2-large.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-3.jpg",
@@ -492,12 +473,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-3.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-4-large.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-3-large.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/feature-work-4-large.jpg",
+      "RelativePath": "assets/img/feature-work-3-large.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -508,7 +489,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-4-large.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-3-large.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-4.jpg",
@@ -528,6 +509,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-4.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\feature-work-4-large.jpg",
+      "SourceId": "Purple-Puzzle-Backend-Mini-Project",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
+      "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
+      "RelativePath": "assets/img/feature-work-4-large.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\img\\feature-work-4-large.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\our-work-01.jpg",
@@ -1100,12 +1100,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\team-06.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-01-small.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work.svg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work-slide-01-small.jpg",
+      "RelativePath": "assets/img/work.svg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1116,7 +1116,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-01-small.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work.svg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-01.jpg",
@@ -1138,12 +1138,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-01.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-02-small.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-01-small.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work-slide-02-small.jpg",
+      "RelativePath": "assets/img/work-slide-01-small.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1154,7 +1154,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-02-small.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-01-small.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-02.jpg",
@@ -1176,12 +1176,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-02.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-03-small.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-02-small.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work-slide-03-small.jpg",
+      "RelativePath": "assets/img/work-slide-02-small.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1192,7 +1192,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-03-small.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-02-small.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-03.jpg",
@@ -1214,12 +1214,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-03.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-04-small.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-03-small.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work-slide-04-small.jpg",
+      "RelativePath": "assets/img/work-slide-03-small.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1230,7 +1230,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-04-small.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-03-small.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-04.jpg",
@@ -1252,12 +1252,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-04.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-05-small.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-04-small.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work-slide-05-small.jpg",
+      "RelativePath": "assets/img/work-slide-04-small.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1268,7 +1268,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-05-small.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-04-small.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-05.jpg",
@@ -1290,12 +1290,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-05.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-06-small.jpg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-05-small.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work-slide-06-small.jpg",
+      "RelativePath": "assets/img/work-slide-05-small.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1306,7 +1306,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-06-small.jpg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-05-small.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-06.jpg",
@@ -1328,12 +1328,12 @@
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-06.jpg"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work.svg",
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\work-slide-06-small.jpg",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
       "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/work.svg",
+      "RelativePath": "assets/img/work-slide-06-small.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1344,7 +1344,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\work.svg"
+      "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-06-small.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\bootstrap.bundle.min.js",

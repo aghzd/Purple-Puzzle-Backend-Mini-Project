@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Purple_Puzzle_Backend_Mini_Project.Data;
+using Purple_Puzzle_Backend_Mini_Project.Services;
+using Purple_Puzzle_Backend_Mini_Project.Services.Interfaces;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,6 +10,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("Default")));
+
+builder.Services.AddScoped<ISliderService, SliderService>();
 
 var app = builder.Build();
 
