@@ -1,4 +1,5 @@
-﻿namespace Purple_Puzzle_Backend_Mini_Project.Models
+﻿
+namespace Purple_Puzzle_Backend_Mini_Project.Models
 {
     public class Slider:BaseEntity
     {

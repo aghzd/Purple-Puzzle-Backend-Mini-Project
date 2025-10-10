@@ -7,6 +7,7 @@ namespace Purple_Puzzle_Backend_Mini_Project.Areas.Admin.Controllers
     {
         public IActionResult Index()
         {
+
             return View();
         }
     }
