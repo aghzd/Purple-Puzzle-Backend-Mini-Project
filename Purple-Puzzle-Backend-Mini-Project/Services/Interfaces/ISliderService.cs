@@ -10,5 +10,6 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services.Interfaces
         public Task<SliderImage> GetSliderImagesAsync(); 
         public Task CreateAsync(SliderCreateVM request);
         public Task DeleteAsync(Slider slider);
+        public Task EditAsync(Slider slider,SliderEditVM request);
     }
 }

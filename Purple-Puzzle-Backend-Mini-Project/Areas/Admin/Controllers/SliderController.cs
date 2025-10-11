@@ -42,5 +42,39 @@ namespace Purple_Puzzle_Backend_Mini_Project.Areas.Admin.Controllers
             await _sliderService.DeleteAsync(slider);
             return Ok();
         }
+        [HttpGet]
+        public async Task<IActionResult> Detail(int id)
+        {
+           var slider = await _sliderService.GetByIdAsync(id);
+            if (slider == null) return NotFound();
+            return View(slider);
+        }
+        [HttpGet]
+        public async Task<IActionResult> Edit(int id)
+        {
+            var slider = await _sliderService.GetByIdAsync(id);
+            if (slider == null) return NotFound();
+            var model = new SliderEditVM
+            {
+                Title = slider.Title,
+                Description = slider.Description,
+                IsActive = slider.IsActive
+            };  
+            return View(model);
+        }
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, SliderEditVM request)
+        {
+            if (!ModelState.IsValid)
+            {
+                return View();
+            }
+            var slider = await _sliderService.GetByIdAsync(id);
+            if (slider == null) return NotFound();
+            await _sliderService.EditAsync(slider,request);
+            return RedirectToAction(nameof(Index));
+        }
     }
 }
+    

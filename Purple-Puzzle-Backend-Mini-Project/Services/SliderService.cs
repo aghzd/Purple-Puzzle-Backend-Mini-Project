@@ -31,6 +31,14 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             await _context.SaveChangesAsync();      
         }
 
+        public async Task EditAsync(Slider slider, SliderEditVM request)
+        {
+            slider.Title = request.Title;
+            slider.Description = request.Description;
+            slider.IsActive = request.IsActive;
+            await _context.SaveChangesAsync();
+        }
+
         public async Task<IEnumerable<SliderVM>> GetAllAsync()
         {
             return await _context.Sliders.OrderBy(s=>s.Id).Select(s=> new SliderVM
