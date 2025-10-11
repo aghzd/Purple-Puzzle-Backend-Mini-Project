@@ -10,6 +10,7 @@
                 <tr>
                     <th>Title</th>
                     <th>Description</th>
+                    <th>Is Active</th>
 
                     <th>Operations</th>
                 </tr>
@@ -20,6 +21,7 @@
                     <tr>
                         <td>@item.Title</td>
                         <td>@item.Description</td>
+                        <td>@item.IsActive</td>
                         <td>
                             <a class="btn btn-dark" asp-action="Detail" asp-route-id="@item.Id">Detail</a>
                             <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary">Edit</a>

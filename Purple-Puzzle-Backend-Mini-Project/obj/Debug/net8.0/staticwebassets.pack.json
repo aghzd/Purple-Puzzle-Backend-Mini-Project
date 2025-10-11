@@ -37,6 +37,10 @@
       "PackagePath": "staticwebassets\\Admin\\img\\undraw_rocket.svg"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\js\\admin-part.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\admin-part.js"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\js\\demo\\chart-area-demo.js",
       "PackagePath": "staticwebassets\\Admin\\js\\demo\\chart-area-demo.js"
     },

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "1QB8v1uANmUPDPTmb5KyhDuyI6jAACiBFkSxRWmioFk=",
+  "Hash": "/KPN176i1dThi41evk822h6CvTu62sS7NiYH7ezkCtc=",
   "Source": "Purple-Puzzle-Backend-Mini-Project",
   "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
   "Mode": "Default",
@@ -205,6 +205,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\Admin\\img\\undraw_rocket.svg"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\js\\admin-part.js",
+      "SourceId": "Purple-Puzzle-Backend-Mini-Project",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
+      "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
+      "RelativePath": "Admin/js/admin-part.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Admin\\js\\admin-part.js"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\js\\demo\\chart-area-demo.js",

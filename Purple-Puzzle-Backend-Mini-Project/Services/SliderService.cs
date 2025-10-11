@@ -13,14 +13,38 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
         {
             _context = context;
         }
+
+        public async Task CreateAsync(SliderCreateVM request)
+        {
+            await _context.Sliders.AddAsync( new Slider
+            {
+                Title = request.Title,
+                Description = request.Description,
+                IsActive = request.IsActive
+            });
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task DeleteAsync(Slider slider)
+        {
+             _context.Sliders.Remove(slider);
+            await _context.SaveChangesAsync();      
+        }
+
         public async Task<IEnumerable<SliderVM>> GetAllAsync()
         {
-            return await _context.Sliders.Select(s=> new SliderVM
+            return await _context.Sliders.OrderBy(s=>s.Id).Select(s=> new SliderVM
             {
                 Id = s.Id,
                 Description = s.Description,
-                Title = s.Title
+                Title = s.Title,
+                IsActive = s.IsActive
             }).ToListAsync();
+        }
+
+        public async Task<Slider> GetByIdAsync(int id)
+        {
+            return await _context.Sliders.FirstOrDefaultAsync(s => s.Id == id);
         }
 
         public async Task<SliderImage> GetSliderImagesAsync()
