@@ -1,0 +1,15 @@
+﻿@model SliderImageEditVM
+
+<div class="container mt-5">
+    <form method="post" asp-action="Edit" enctype="multipart/form-data" class="forms-sample">
+        <div class="form-group">
+            <label>Image: </label>
+            <input asp-for="EditImage" type="file" class="form-control" />
+            <span class="text-danger" asp-validation-for="EditImage"></span>
+            </div>
+        <button type="submit" class="btn btn-primary me-2">Submit</button>
+        <a asp-action="Index" class="btn btn-light">Cancel</a>
+        <div asp-validation-summary="All" class="text-danger"></div>
+    </form>
+</div>
+

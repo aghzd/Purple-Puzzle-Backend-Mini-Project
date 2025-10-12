@@ -1,0 +1,11 @@
+﻿@model SliderImage
+
+<div class="container mt-5">
+    <form method="post" asp-action="Create" class="forms-sample">
+        <div class="form-group">
+            <label>Image: </label>
+            <img src="~/assets/img/@Model.Image" style="width:120px; height:120px;" />
+        </div>
+        <a asp-action="Index" class="btn btn-light">Back</a>
+    </form>
+</div> 

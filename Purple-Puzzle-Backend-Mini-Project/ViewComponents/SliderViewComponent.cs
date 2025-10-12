@@ -27,6 +27,6 @@ namespace Purple_Puzzle_Backend_Mini_Project.ViewComponents
     public class SliderVCVM
     {
         public IEnumerable<SliderVM> Sliders { get; set; }
-        public SliderImage SliderImage { get; set; }
+        public IEnumerable<SliderImageVM> SliderImage { get; set; }
     }
 }

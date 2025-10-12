@@ -9,9 +9,11 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
     public class SliderService : ISliderService
     {
         private readonly AppDbContext _context;
-        public SliderService(AppDbContext context)
+        private readonly IWebHostEnvironment _env;
+        public SliderService(AppDbContext context, IWebHostEnvironment env)
         {
             _context = context;
+            _env = env;
         }
 
         public async Task CreateAsync(SliderCreateVM request)
@@ -39,6 +41,38 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             await _context.SaveChangesAsync();
         }
 
+
+        public async Task EditImageAsync(SliderImage sliderImage, SliderImageEditVM request)
+        {
+            string oldImageFileName = sliderImage.Image;
+
+            if (request.EditImage != null && request.EditImage.Length > 0)
+            {
+                string fileName = Guid.NewGuid().ToString() + "_" + request.EditImage.FileName;
+                string folderPath = Path.Combine(_env.WebRootPath, "img");
+                string filePath = Path.Combine(folderPath, fileName);
+
+                using FileStream stream = new(filePath, FileMode.Create);
+                await request.EditImage.CopyToAsync(stream);
+
+                sliderImage.Image = fileName;
+
+                if (!string.IsNullOrEmpty(oldImageFileName))
+                {
+                    string oldPath = Path.Combine(_env.WebRootPath, "img", oldImageFileName);
+                    if (System.IO.File.Exists(oldPath))
+                    {
+                        System.IO.File.Delete(oldPath);
+                    }
+                }
+            }
+
+            
+
+            await _context.SaveChangesAsync();
+        }
+
+
         public async Task<IEnumerable<SliderVM>> GetAllAsync()
         {
             return await _context.Sliders.OrderBy(s=>s.Id).Select(s=> new SliderVM
@@ -55,9 +89,18 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             return await _context.Sliders.FirstOrDefaultAsync(s => s.Id == id);
         }
 
-        public async Task<SliderImage> GetSliderImagesAsync()
+        public async Task<SliderImage> GetImageByIdAsync(int id)
         {
-           return await _context.SliderImages.FirstOrDefaultAsync();
+            return await _context.SliderImages.FirstOrDefaultAsync(s => s.Id == id);
+        }
+
+        public async Task<IEnumerable<SliderImageVM>> GetSliderImagesAsync()
+        {
+            return await _context.SliderImages.Select(s => new SliderImageVM
+            {
+                Id = s.Id,
+                Image = s.Image
+            }).ToListAsync();
         }
     }
 }
