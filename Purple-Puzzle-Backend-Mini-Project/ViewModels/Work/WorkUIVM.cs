@@ -5,5 +5,7 @@
         public int Id { get; set; }
         public string CardText { get; set; }
         public string MainImage { get; set; }
+        public string ClassCategory { get; set; }
+        public string CategoryName { get; set; }
     }
 }

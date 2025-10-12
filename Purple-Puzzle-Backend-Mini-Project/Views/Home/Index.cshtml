@@ -44,19 +44,24 @@
     <div class="row gx-5 gx-sm-3 gx-lg-5 gy-lg-5 gy-3 pb-3 projects">
 
         <!-- Start Recent Work -->
-        <div class="col-xl-3 col-md-4 col-sm-6 project ui branding">
-            <a href="#" class="service-work card border-0 text-white shadow-sm overflow-hidden mx-5 m-sm-0">
-                <img class="service card-img" src="./assets/img/services-01.jpg" alt="Card image">
-                <div class="service-work-vertical card-img-overlay d-flex align-items-end">
-                    <div class="service-work-content text-left text-light">
-                        <span class="btn btn-outline-light rounded-pill mb-lg-3 px-lg-4 light-300">UI/UX design</span>
-                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing</p>
+        @foreach(var item in Model.Works)
+        {
+            <div class="col-xl-3 col-md-4 col-sm-6 @item.ClassCategory">
+                <a href="#" class="service-work card border-0 text-white shadow-sm overflow-hidden mx-5 m-sm-0">
+                    <img class="service card-img" src="./assets/img/@item.MainImage" alt="Card image">
+                    <div class="service-work-vertical card-img-overlay d-flex align-items-end">
+                        <div class="service-work-content text-left text-light">
+                            <span class="btn btn-outline-light rounded-pill mb-lg-3 px-lg-4 light-300">@item.CategoryName</span>
+                            <p class="card-text">@item.CardText</p>
+                        </div>
                     </div>
-                </div>
-            </a>
-        </div><!-- End Recent Work -->
+                </a>    
+            </div>
+
+            <!-- End Recent Work -->
+        }
         <!-- Start Recent Work -->
-        <div class="col-xl-3 col-md-4 col-sm-6 project ui graphic">
+@*         <div class="col-xl-3 col-md-4 col-sm-6 project ui graphic">
             <a href="#" class="service-work card border-0 text-white shadow-sm overflow-hidden mx-5 m-sm-0">
                 <img class="card-img" src="./assets/img/services-02.jpg" alt="Card image">
                 <div class="service-work-vertical card-img-overlay d-flex align-items-end">
@@ -138,7 +143,7 @@
                     </div>
                 </div>
             </a>
-        </div><!-- End Recent Work -->
+        </div><!-- End Recent Work --> *@
 
     </div>
 </section>
