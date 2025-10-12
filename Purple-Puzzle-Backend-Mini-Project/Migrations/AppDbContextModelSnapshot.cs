@@ -21,6 +21,27 @@ namespace Purple_Puzzle_Backend_Mini_Project.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Category", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("DataFilter")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Categories");
+                });
+
             modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Slider", b =>
                 {
                     b.Property<int>("Id")
@@ -60,6 +81,96 @@ namespace Purple_Puzzle_Backend_Mini_Project.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("SliderImages");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Work", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("CardText")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("CategoryId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("Price")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CategoryId");
+
+                    b.ToTable("Works");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.WorkImage", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<bool>("IsMain")
+                        .HasColumnType("bit");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("WorkId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("WorkId");
+
+                    b.ToTable("WorkImages");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Work", b =>
+                {
+                    b.HasOne("Purple_Puzzle_Backend_Mini_Project.Models.Category", "Category")
+                        .WithMany("Works")
+                        .HasForeignKey("CategoryId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Category");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.WorkImage", b =>
+                {
+                    b.HasOne("Purple_Puzzle_Backend_Mini_Project.Models.Work", "Work")
+                        .WithMany("WorkImages")
+                        .HasForeignKey("WorkId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Work");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Category", b =>
+                {
+                    b.Navigation("Works");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Work", b =>
+                {
+                    b.Navigation("WorkImages");
                 });
 #pragma warning restore 612, 618
         }
