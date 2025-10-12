@@ -13,17 +13,38 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
         {
             _context = context;
         }
-        public async Task<IEnumerable<WorkUIVM>> GetAllAsync()
+        public async Task<IEnumerable<WorkUIVM>> GetAllAsync(int? take = null)
         {
             var works = await _context.Works.Include(w=>w.Category).Include(w => w.WorkImages).ToListAsync();
-            return  works.Select(w => new WorkUIVM
+           
+            var allWorks = works.Select(w => new WorkUIVM
             {
                 Id = w.Id,
+                Title = w.Title,
                 CardText = w.CardText,
                 ClassCategory = w.ClassCategory,
                 CategoryName = w.Category.Name,
                 MainImage = w.WorkImages.Where(w=>w.IsMain).FirstOrDefault().Name
             });
+            if (take is null)
+                return allWorks;
+            return allWorks.Take(take.Value);
+        }
+
+        public async Task<IEnumerable<RecentWorkVM>> GetAllRecentAsync(int? take = null)
+        {
+            var works = await _context.Works.ToListAsync();
+
+            var recentWorks = works.Select(w => new RecentWorkVM
+            {
+                Id = w.Id,
+                Title = w.Title,
+                CardText = w.CardText,
+                IsRecentImage = w.WorkImages.Where(w=>w.IsRecent).FirstOrDefault().Name
+            });
+            if (take is null)
+                return recentWorks;
+            return recentWorks.OrderByDescending(w => w.Id).Take(take.Value);
         }
     }
 }

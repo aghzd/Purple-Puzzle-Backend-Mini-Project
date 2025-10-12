@@ -4,6 +4,8 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services.Interfaces
 {
     public interface IWorkService
     {
-        Task<IEnumerable<WorkUIVM>> GetAllAsync();
+        Task<IEnumerable<WorkUIVM>> GetAllAsync(int? take = null);
+        Task<IEnumerable<RecentWorkVM>> GetAllRecentAsync(int? take = null);
+
     }
 }

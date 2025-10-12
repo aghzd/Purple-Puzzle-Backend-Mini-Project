@@ -19,10 +19,12 @@ namespace Purple_Puzzle_Backend_Mini_Project.Controllers
         {
             var categories = await _categoryService.GetAllUIAsync();
             var works = await _workService.GetAllAsync();
+            var recentWorks = await _workService.GetAllRecentAsync(4);
             var model = new HomeVM
             {
                 Categories = categories,
-                Works = works
+                Works = works,
+                RecentWorks = recentWorks
             };
             return View(model);
         }

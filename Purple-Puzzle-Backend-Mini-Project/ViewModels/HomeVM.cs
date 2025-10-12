@@ -9,5 +9,7 @@ namespace Purple_Puzzle_Backend_Mini_Project.ViewModels
     {
         public IEnumerable<CategoryUIVM>  Categories { get; set; }
         public IEnumerable<WorkUIVM> Works { get; set; }
+        public IEnumerable<RecentWorkVM> RecentWorks { get; set; }
+
     }
 }

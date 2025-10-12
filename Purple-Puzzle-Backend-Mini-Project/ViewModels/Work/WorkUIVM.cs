@@ -3,6 +3,7 @@
     public class WorkUIVM
     {
         public int Id { get; set; }
+        public string Title { get; set; }
         public string CardText { get; set; }
         public string MainImage { get; set; }
         public string ClassCategory { get; set; }
