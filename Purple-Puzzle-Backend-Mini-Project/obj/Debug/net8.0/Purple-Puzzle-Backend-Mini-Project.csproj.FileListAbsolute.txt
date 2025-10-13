@@ -253,3 +253,4 @@ C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-Backend-Mini-Project\Purple-Puzzle
 C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-Backend-Mini-Project\Purple-Puzzle-Backend-Mini-Project\obj\Debug\net8.0\Purple-Puzzle-Backend-Mini-Project.pdb
 C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-Backend-Mini-Project\Purple-Puzzle-Backend-Mini-Project\obj\Debug\net8.0\Purple-Puzzle-Backend-Mini-Project.genruntimeconfig.cache
 C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-Backend-Mini-Project\Purple-Puzzle-Backend-Mini-Project\obj\Debug\net8.0\ref\Purple-Puzzle-Backend-Mini-Project.dll
+C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-Backend-Mini-Project\Purple-Puzzle-Backend-Mini-Project\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
