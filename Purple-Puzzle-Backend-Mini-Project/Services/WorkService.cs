@@ -25,6 +25,7 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
                 ClassCategory = w.ClassCategory,
                 CategoryName = w.Category.Name,
                 Description= w.Description,
+                Price = w.Price,
                 MainImage = w.WorkImages.Where(w=>w.IsMain).FirstOrDefault().Name
             });
             if (take is null)

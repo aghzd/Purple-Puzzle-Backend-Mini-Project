@@ -7709,6 +7709,10 @@
       "PackagePath": "staticwebassets\\assets\\img\\work.svg"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\basket.js",
+      "PackagePath": "staticwebassets\\assets\\js\\basket.js"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\bootstrap.bundle.min.js",
       "PackagePath": "staticwebassets\\assets\\js\\bootstrap.bundle.min.js"
     },

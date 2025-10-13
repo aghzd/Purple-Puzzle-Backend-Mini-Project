@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "kTGcSur++8SQgHOQD/sYitC+d9zNENdeK9ul0rKpzS8=",
+  "Hash": "TYMLb/ZPF15YnDTvf6Kw3c9j1SmgUlkEyTa7kTPb/Zk=",
   "Source": "Purple-Puzzle-Backend-Mini-Project",
   "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
   "Mode": "Default",
@@ -36647,6 +36647,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\assets\\img\\work-slide-06-small.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\basket.js",
+      "SourceId": "Purple-Puzzle-Backend-Mini-Project",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
+      "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
+      "RelativePath": "assets/js/basket.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\js\\basket.js"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\bootstrap.bundle.min.js",

@@ -55,8 +55,13 @@
                             <p class="card-text">@item.CardText</p>
                         </div>
                     </div>
-                </a>    
+                </a>
+                <div class="price">
+                    <button data-id="@item.Id" class="btn btn-primary basket-add-btn">Add to cart</button>
+                    <span class="text-black-50">@item.Price</span>
+                </div>  
             </div>
+           
 
             <!-- End Recent Work -->
         }
