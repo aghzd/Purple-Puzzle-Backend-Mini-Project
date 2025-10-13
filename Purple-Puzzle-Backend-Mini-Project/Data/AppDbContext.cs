@@ -12,6 +12,7 @@ namespace Purple_Puzzle_Backend_Mini_Project.Data
         public DbSet<WorkImage> WorkImages { get; set; }
         public DbSet<AboutUs> AboutUs { get; set; }
         public DbSet<Team> Teams { get; set; }
+        public DbSet<OurPartner> OurPartners { get; set; }
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
     }
 }

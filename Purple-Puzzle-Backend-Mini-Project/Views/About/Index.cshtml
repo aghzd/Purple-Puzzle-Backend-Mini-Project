@@ -1,7 +1,7 @@
 ﻿@model AboutVM
 
 <!-- Start Banner Hero -->
-@foreach(var item in Model.AboutUsUIVMs)
+@foreach(var item in Model.AboutUs)
 {
     <section class="bg-light w-100">
         <div class="container">
@@ -33,27 +33,16 @@
         </div>
 
         <div class="col-lg-9 row">
-            <div class="team-member col-md-4">
-                <img class="team-member-img img-fluid rounded-circle p-4" src="./assets/img/team-01.jpg" alt="Card image">
-                <ul class="team-member-caption list-unstyled text-center pt-4 text-muted light-300">
-                    <li>John Doe</li>
-                    <li>Business Development</li>
-                </ul>
-            </div>
-            <div class="team-member col-md-4">
-                <img class="team-member-img img-fluid rounded-circle p-4" src="./assets/img/team-02.jpg" alt="Card image">
-                <ul class="team-member-caption list-unstyled text-center pt-4 text-muted light-300">
-                    <li>Jane Doe</li>
-                    <li>Media Development</li>
-                </ul>
-            </div>
-            <div class="team-member col-md-4">
-                <img class="team-member-img img-fluid rounded-circle p-4" src="./assets/img/team-03.jpg" alt="Card image">
-                <ul class="team-member-caption list-unstyled text-center pt-4 text-muted light-300">
-                    <li>Sam</li>
-                    <li>Developer</li>
-                </ul>
-            </div>
+            @foreach(var item in Model.Teams)
+            {
+                <div class="team-member col-md-4">
+                    <img class="team-member-img img-fluid rounded-circle p-4" src="./assets/img/@item.Image" alt="Card image">
+                    <ul class="team-member-caption list-unstyled text-center pt-4 text-muted light-300">
+                        <li>@item.Name</li>
+                        <li>@item.Job</li>
+                    </ul>
+                </div>
+            }
         </div>
 
     </div>
@@ -64,30 +53,18 @@
     <div class="container py-5">
         <h2 class="h2 text-white text-center py-5">Our Partner</h2>
         <div class="row text-center">
-            <div class="col-md-3 mb-3">
-                <div class="card partner-wap py-5">
-                    <a href="#"><i class='display-1 text-white bx bxs-buildings'></i></a>
+            @foreach(var item in Model.OurPartners)
+            {
+                <div class="col-md-3 mb-3">
+                    <div class="card partner-wap py-5">
+                        <a href="#"><i class='display-1 @item.IconName'></i></a>
+                    </div>
                 </div>
-            </div>
-            <div class="col-md-3 mb-3">
-                <div class="card partner-wap py-5">
-                    <a href="#"><i class='display-1 bx text-white bxs-check-shield bx-lg'></i></a>
-                </div>
-            </div>
-            <div class="col-md-3 mb-3">
-                <div class="card partner-wap py-5">
-                    <a href="#"><i class='display-1 text-white bx bxs-bolt-circle'></i></a>
-                </div>
-            </div>
-            <div class="col-md-3 mb-3">
-                <div class="card partner-wap py-5">
-                    <a href="#"><i class='display-1 text-white bx bxs-spa'></i></a>
-                </div>
-            </div>
+            }
         </div>
     </div>
 </section>
-<!--End Our Partner-->
+<!--End Our Partner-->      
 <!-- Start Progress -->
 <section class="bg-white py-5">
     <div class="container my-4">

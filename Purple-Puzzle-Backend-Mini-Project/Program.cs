@@ -14,7 +14,11 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 builder.Services.AddScoped<ISliderService, SliderService>();
 builder.Services.AddScoped<ICategoryService, CategoryService>();
 builder.Services.AddScoped<IWorkService, WorkService>();
-builder.Services.AddScoped<IAboutService, IAboutService>();
+builder.Services.AddScoped<IAboutService, AboutService>();
+builder.Services.AddScoped<ITeamService, TeamService>();
+builder.Services.AddScoped<IOurPartnerService, OurPartnerService>();
+
+
 
 
 

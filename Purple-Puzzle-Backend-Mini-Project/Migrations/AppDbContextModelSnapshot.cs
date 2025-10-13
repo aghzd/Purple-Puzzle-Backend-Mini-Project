@@ -63,6 +63,23 @@ namespace Purple_Puzzle_Backend_Mini_Project.Migrations
                     b.ToTable("Categories");
                 });
 
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.OurPartner", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("IconName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("OurPartners");
+                });
+
             modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Slider", b =>
                 {
                     b.Property<int>("Id")
@@ -102,6 +119,31 @@ namespace Purple_Puzzle_Backend_Mini_Project.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("SliderImages");
+                });
+
+            modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Team", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Image")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Job")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Teams");
                 });
 
             modelBuilder.Entity("Purple_Puzzle_Backend_Mini_Project.Models.Work", b =>
