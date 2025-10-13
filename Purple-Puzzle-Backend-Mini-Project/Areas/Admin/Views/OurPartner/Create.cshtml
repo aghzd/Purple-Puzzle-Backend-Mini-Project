@@ -1,0 +1,16 @@
+﻿@model OurPartnerCreateVM
+
+<div class="container mt-5">
+    <form method="post" asp-action="Create" class="forms-sample">
+        <div class="form-group">
+            <label>Icon Name: </label>
+            <input asp-for="IconName" class="form-control" maxlength="none">
+            <span class="text-danger" asp-validation-for="IconName"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary me-2">Submit</button>
+        <a asp-action="Index" class="btn btn-light">Cancel</a>
+    </form>
+</div>
+
+
