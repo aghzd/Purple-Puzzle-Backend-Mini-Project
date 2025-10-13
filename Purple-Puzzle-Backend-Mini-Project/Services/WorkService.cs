@@ -8,7 +8,7 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
 {
     public class WorkService : IWorkService
     {
-        private readonly AppDbContext _context;
+        private readonly AppDbContext _context; 
         public WorkService(AppDbContext context)
         {
             _context = context;

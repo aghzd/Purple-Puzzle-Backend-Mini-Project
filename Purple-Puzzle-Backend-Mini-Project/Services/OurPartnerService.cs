@@ -39,5 +39,20 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
                 IconName = o.IconName
             }).ToListAsync();
         }
+        public async Task DeleteAsync(OurPartner ourPartner)
+        {
+             _context.OurPartners.Remove(ourPartner);
+            await _context.SaveChangesAsync();
+        }
+        public async Task<OurPartner> GetByIdAsync(int id)
+        {
+            return await _context.OurPartners.FirstOrDefaultAsync(o => o.Id == id);
+        }
+
+        public async Task EditAsync(OurPartner ourPartner, OurPartnerEditVM request)
+        {
+            ourPartner.IconName = request.IconName;
+            await _context.SaveChangesAsync();
+        }
     }
 }

@@ -2,7 +2,7 @@
 
 
 <div class="container mt-4 ">
-    <h1 class="text-center">Slider Management</h1>
+    <h1 class="text-center">Our Partner Management</h1>
     <a asp-action="Create" class="btn btn-success">Create</a>
     <div class="table-responsive mt-4">
         <table class="table">
@@ -21,7 +21,7 @@
                         <td>
                             <a class="btn btn-dark" asp-action="Detail" asp-route-id="@item.Id">Detail</a>
                             <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary">Edit</a>
-                            <button data-id="@item.Id" class="btn btn-danger delete-slider-btn">Delete</button>
+                            <button data-id="@item.Id" class="btn btn-danger delete-ourpartner-btn">Delete</button>
                         </td>
                     </tr>
                 }

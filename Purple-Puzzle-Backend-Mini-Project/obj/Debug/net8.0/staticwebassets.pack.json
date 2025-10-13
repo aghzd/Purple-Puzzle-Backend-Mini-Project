@@ -57,6 +57,10 @@
       "PackagePath": "staticwebassets\\Admin\\js\\demo\\datatables-demo.js"
     },
     {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\js\\ourpartner.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\ourpartner.js"
+    },
+    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\Admin\\js\\sb-admin-2.js",
       "PackagePath": "staticwebassets\\Admin\\js\\sb-admin-2.js"
     },
@@ -7469,10 +7473,6 @@
       "PackagePath": "staticwebassets\\assets\\fonts\\boxicons.woff2"
     },
     {
-      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\1eefbf6a-bc4f-485c-ab83-70c575d905a2_banner-bg-01.jpg",
-      "PackagePath": "staticwebassets\\assets\\img\\1eefbf6a-bc4f-485c-ab83-70c575d905a2_banner-bg-01.jpg"
-    },
-    {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\apple-icon.png",
       "PackagePath": "staticwebassets\\assets\\img\\apple-icon.png"
     },
@@ -7491,6 +7491,10 @@
     {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\banner-img-02.svg",
       "PackagePath": "staticwebassets\\assets\\img\\banner-img-02.svg"
+    },
+    {
+      "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\eec561e9-43f3-4e0d-a572-0479b8e9b812_banner-bg-01.jpg",
+      "PackagePath": "staticwebassets\\assets\\img\\eec561e9-43f3-4e0d-a572-0479b8e9b812_banner-bg-01.jpg"
     },
     {
       "Id": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\favicon.ico",
