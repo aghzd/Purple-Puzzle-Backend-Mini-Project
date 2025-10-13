@@ -8,5 +8,6 @@
         public string MainImage { get; set; }
         public string ClassCategory { get; set; }
         public string CategoryName { get; set; }
+        public string Description { get; set; }
     }
 }

@@ -45,10 +45,10 @@ namespace Purple_Puzzle_Backend_Mini_Project.Areas.Admin.Controllers
                 }
             }
 
-            if (!ModelState.IsValid)
-            {
-                return View(request);
-            }
+            //if (!ModelState.IsValid)
+            //{
+            //    return View(request);
+            //}
 
             await _sliderService.EditImageAsync(sliderImage, request);
             return RedirectToAction(nameof(Index));

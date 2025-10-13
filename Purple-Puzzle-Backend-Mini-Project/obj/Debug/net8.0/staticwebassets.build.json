@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "/KPN176i1dThi41evk822h6CvTu62sS7NiYH7ezkCtc=",
+  "Hash": "3E+/ft2jzgIzDtf9Q9DMCwDfyQWxrP4d8YFN4kDFEuc=",
   "Source": "Purple-Puzzle-Backend-Mini-Project",
   "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
   "Mode": "Default",
@@ -35509,6 +35509,25 @@
       "OriginalItemSpec": "wwwroot\\assets\\fonts\\boxicons.woff2"
     },
     {
+      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\1eefbf6a-bc4f-485c-ab83-70c575d905a2_banner-bg-01.jpg",
+      "SourceId": "Purple-Puzzle-Backend-Mini-Project",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
+      "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
+      "RelativePath": "assets/img/1eefbf6a-bc4f-485c-ab83-70c575d905a2_banner-bg-01.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\img\\1eefbf6a-bc4f-485c-ab83-70c575d905a2_banner-bg-01.jpg"
+    },
+    {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\apple-icon.png",
       "SourceId": "Purple-Puzzle-Backend-Mini-Project",
       "SourceType": "Discovered",
@@ -35526,25 +35545,6 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\assets\\img\\apple-icon.png"
-    },
-    {
-      "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\banner-bg-01.jpg",
-      "SourceId": "Purple-Puzzle-Backend-Mini-Project",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\",
-      "BasePath": "_content/Purple-Puzzle-Backend-Mini-Project",
-      "RelativePath": "assets/img/banner-bg-01.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\img\\banner-bg-01.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\img\\banner-bg-02.jpg",

@@ -41,37 +41,44 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             await _context.SaveChangesAsync();
         }
 
-
         public async Task EditImageAsync(SliderImage sliderImage, SliderImageEditVM request)
         {
             string oldImageFileName = sliderImage.Image;
 
             if (request.EditImage != null && request.EditImage.Length > 0)
             {
-                string fileName = Guid.NewGuid().ToString() + "_" + request.EditImage.FileName;
-                string folderPath = Path.Combine(_env.WebRootPath, "img");
+             
+                string originalFileName = Path.GetFileName(request.EditImage.FileName);
+                string fileName = Guid.NewGuid() + "_" + originalFileName;
+
+                string folderPath = Path.Combine(_env.WebRootPath, "assets", "img");
+
+                
+                if (!Directory.Exists(folderPath))
+                {
+                    Directory.CreateDirectory(folderPath);
+                }
+
                 string filePath = Path.Combine(folderPath, fileName);
 
                 using FileStream stream = new(filePath, FileMode.Create);
                 await request.EditImage.CopyToAsync(stream);
 
+                
                 sliderImage.Image = fileName;
 
+                
                 if (!string.IsNullOrEmpty(oldImageFileName))
                 {
-                    string oldPath = Path.Combine(_env.WebRootPath, "img", oldImageFileName);
+                    string oldPath = Path.Combine(folderPath, oldImageFileName);
                     if (System.IO.File.Exists(oldPath))
                     {
                         System.IO.File.Delete(oldPath);
                     }
                 }
             }
-
-            
-
             await _context.SaveChangesAsync();
         }
-
 
         public async Task<IEnumerable<SliderVM>> GetAllAsync()
         {
