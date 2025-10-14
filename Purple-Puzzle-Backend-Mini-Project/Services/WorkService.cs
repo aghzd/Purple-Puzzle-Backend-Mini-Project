@@ -9,11 +9,46 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
 {
     public class WorkService : IWorkService
     {
-        private readonly AppDbContext _context; 
-        public WorkService(AppDbContext context)
+        private readonly AppDbContext _context;
+        private readonly IWebHostEnvironment _env;
+        public WorkService(AppDbContext context, IWebHostEnvironment env)
         {
             _context = context;
+            _env = env;
         }
+
+        public async Task CreateAsync(WorkCreateVM request)
+        {
+            List<WorkImage> workImages = new();
+
+            foreach (var item in request.Images)
+            {
+                string fileName = Guid.NewGuid().ToString() + "_" + item.FileName;
+                string filePath = Path.Combine(_env.WebRootPath, "assets", "img");
+
+                using FileStream stream = new(filePath, FileMode.Create);   
+                await item.CopyToAsync(stream);
+
+                workImages.Add(new WorkImage
+                {
+                    Name = fileName
+                });
+
+            }
+            workImages.FirstOrDefault().IsMain = true;
+
+            var work = new Work
+            {
+                Title = request.Title,
+                Description = request.Description,
+                Price = request.Price,
+                CategoryId = request.CategoryId,
+                WorkImages = workImages
+            };
+            await _context.Works.AddAsync(work);
+            await _context.SaveChangesAsync();
+        }
+
         public async Task<IEnumerable<WorkUIVM>> GetAllAsync(int? take = null)
         {
             var works = await _context.Works.Include(w=>w.Category).Include(w => w.WorkImages).ToListAsync();
@@ -48,6 +83,22 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             if (take is null)
                 return recentWorks;
             return recentWorks.OrderByDescending(w => w.Id).Take(take.Value);
+        }
+
+        public async Task<IEnumerable<WorkVM>> GetAllWorksAsync()
+        {
+           var works = await _context.Works.Include(w => w.Category)
+                                     .Include(w => w.WorkImages)
+                                     .Select(w => new WorkVM
+           {
+               Id = w.Id,
+               Title = w.Title,
+               Description = w.Description,
+               Price = w.Price,
+               CategoryName = w.Category.Name,
+               MainImage = w.WorkImages.Where(w => w.IsMain).FirstOrDefault().Name
+           }).ToListAsync();
+            return works;
         }
 
         public async Task<Work> GetByIdAsync(int id)
