@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
+using Purple_Puzzle_Backend_Mini_Project.Helpers.Enums;
 using Purple_Puzzle_Backend_Mini_Project.Models;
 using Purple_Puzzle_Backend_Mini_Project.ViewModels.Account;
 
@@ -9,10 +10,14 @@ namespace Purple_Puzzle_Backend_Mini_Project.Controllers
     {
         private readonly UserManager<AppUser> _userManager;
         private readonly SignInManager<AppUser> _signInManager;
-        public AccountController(UserManager<AppUser> userManager, SignInManager<AppUser> signInManager)
+        private readonly RoleManager<IdentityRole> _roleManager;
+        public AccountController(UserManager<AppUser> userManager,
+                                 SignInManager<AppUser> signInManager,
+                                 RoleManager<IdentityRole> roleManager)
         {
             _userManager = userManager;
             _signInManager = signInManager;
+            _roleManager = roleManager;
         }
 
         [HttpGet]
@@ -47,6 +52,7 @@ namespace Purple_Puzzle_Backend_Mini_Project.Controllers
                 }
                 return View(request);
             }
+            await _userManager.AddToRoleAsync(user, Roles.Member.ToString());
 
             return RedirectToAction("Index", "Home");
         }
@@ -91,5 +97,21 @@ namespace Purple_Puzzle_Backend_Mini_Project.Controllers
             await _signInManager.SignOutAsync();
             return RedirectToAction("Index", "Home");
         }
+
+        // Rol Yaratmaq ucun yazilir 1 defe vso
+        //[HttpGet]
+        //public async Task<IActionResult> CreateRoles()
+        //{
+        //    foreach (var item in Enum.GetValues(typeof(Roles)))
+        //    {
+        //        if (!await _roleManager.RoleExistsAsync(item.ToString()))
+        //        {
+        //            await _roleManager.CreateAsync(new IdentityRole { Name = item.ToString() });
+        //        }
+        //    }
+        //    return Ok();
+        //}
+
+
     }
 }

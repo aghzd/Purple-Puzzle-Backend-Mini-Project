@@ -22,10 +22,13 @@
                         <li class="nav-item">
                             <a class="nav-link btn-outline-primary rounded-pill px-3" asp-controller="Work" asp-action="Index">Work</a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link btn-outline-primary rounded-pill px-3" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Admin</a>
-                        </li>   
-                        <li class="nav-item">
+                         @if (User.Identity.IsAuthenticated && (User.IsInRole("Admin") || User.IsInRole("SuperAdmin")) && !User.IsInRole("Member"))
+                         {
+                            <li class="nav-item">
+                                 <a class="nav-link btn-outline-primary rounded-pill px-3" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Admin</a>
+                            </li>
+                         }  
+                    <li class="nav-item">
                             <a class="nav-link btn-outline-primary rounded-pill px-3" href="contact.html">Contact</a>
                         </li>
                         <li class="nav-item">

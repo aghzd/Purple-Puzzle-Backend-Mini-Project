@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Purple_Puzzle_Backend_Mini_Project.Services;
 using Purple_Puzzle_Backend_Mini_Project.Services.Interfaces;
 using Purple_Puzzle_Backend_Mini_Project.ViewModels.OurPartner;
@@ -7,6 +8,7 @@ using Purple_Puzzle_Backend_Mini_Project.ViewModels.Slider;
 namespace Purple_Puzzle_Backend_Mini_Project.Areas.Admin.Controllers
 {
     [Area("Admin")]
+    [Authorize(Roles = "Admin,SuperAdmin")]
     public class OurPartnerController : Controller
     {
         private readonly IOurPartnerService _partnerService;
