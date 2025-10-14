@@ -110,14 +110,21 @@ namespace Purple_Puzzle_Backend_Mini_Project.Areas.Admin.Controllers
                 
             }
 
-            //if (!ModelState.IsValid)
-            //{
-            //    return View(request);
-            //}
+            
 
             await _workService.EditAsync(work, request);
             return RedirectToAction(nameof(Index));
         }
+
+        [HttpPost]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var work = await _workService.GetByIdAsync(id);
+            if (work == null) return NotFound();
+            await _workService.DeleteAsync(work);
+            return Ok();
+        }
+
         [HttpGet]
         public async Task<IActionResult> Detail(int id)
         {

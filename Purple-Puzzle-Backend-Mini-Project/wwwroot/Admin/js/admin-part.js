@@ -25,5 +25,3 @@ deleteSliderBtns.forEach(btn => {
     });
 });
 
-
-

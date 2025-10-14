@@ -12,5 +12,6 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services.Interfaces
         public Task CreateAsync(WorkCreateVM request);
         public Task<Work> GetByIdAsync(int id);
         public Task EditAsync(Work work, WorkEditVM request);
+        public Task DeleteAsync(Work work);
     }
 }

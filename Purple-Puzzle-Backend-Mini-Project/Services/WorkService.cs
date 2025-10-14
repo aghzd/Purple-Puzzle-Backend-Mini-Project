@@ -53,6 +53,26 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             await _context.SaveChangesAsync();
         }
 
+        public async Task DeleteAsync(Work work)
+        {
+            string folderPath = Path.Combine(_env.WebRootPath, "assets", "img");
+
+            foreach (var image in work.WorkImages)
+            {
+                string imagePath = Path.Combine(folderPath, image.Name);
+                if (System.IO.File.Exists(imagePath))
+                {
+                    System.IO.File.Delete(imagePath);
+                }
+            }
+
+            _context.WorkImages.RemoveRange(work.WorkImages);
+
+            _context.Works.Remove(work);
+
+            await _context.SaveChangesAsync();
+        }
+
         public async Task EditAsync(Work work, WorkEditVM request)
         {
             if (request.EditImages != null && request.EditImages.Count > 0)
