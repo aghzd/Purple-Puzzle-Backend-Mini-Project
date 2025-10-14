@@ -47,7 +47,6 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
 
             if (request.EditImage != null && request.EditImage.Length > 0)
             {
-             
                 string originalFileName = Path.GetFileName(request.EditImage.FileName);
                 string fileName = Guid.NewGuid() + "_" + originalFileName;
 

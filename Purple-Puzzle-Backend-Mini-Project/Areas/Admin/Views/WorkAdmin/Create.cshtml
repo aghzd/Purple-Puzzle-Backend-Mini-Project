@@ -17,6 +17,16 @@
             <input asp-for="Price" class="form-control" maxlength="none">
             <span class="text-danger" asp-validation-for="Price"></span>
         </div>
+         <div class="form-group">
+            <label>Card Text: </label>
+            <input asp-for="CardText" class="form-control" maxlength="none">
+            <span class="text-danger" asp-validation-for="CardText"></span>
+        </div>
+        <div class="form-group">
+            <label>Class Category: </label>
+            <input asp-for="ClassCategory" class="form-control" maxlength="none">
+            <span class="text-danger" asp-validation-for="ClassCategory"></span>
+        </div>
         <div class="form-group">
             <label>Category: </label>
             <select asp-for="CategoryId" asp-items="@ViewBag.Categories" class="form-control"> </select>

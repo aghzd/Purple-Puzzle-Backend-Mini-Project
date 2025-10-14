@@ -3,6 +3,7 @@ using NuGet.Protocol;
 using Purple_Puzzle_Backend_Mini_Project.Data;
 using Purple_Puzzle_Backend_Mini_Project.Models;
 using Purple_Puzzle_Backend_Mini_Project.Services.Interfaces;
+using Purple_Puzzle_Backend_Mini_Project.ViewModels.Slider;
 using Purple_Puzzle_Backend_Mini_Project.ViewModels.Work;
 
 namespace Purple_Puzzle_Backend_Mini_Project.Services
@@ -24,28 +25,86 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             foreach (var item in request.Images)
             {
                 string fileName = Guid.NewGuid().ToString() + "_" + item.FileName;
-                string filePath = Path.Combine(_env.WebRootPath, "assets", "img");
+                string filePath = Path.Combine(_env.WebRootPath, "assets", "img",fileName);
 
                 using FileStream stream = new(filePath, FileMode.Create);   
                 await item.CopyToAsync(stream);
 
                 workImages.Add(new WorkImage
-                {
+                {   
                     Name = fileName
-                });
-
+                });     
             }
             workImages.FirstOrDefault().IsMain = true;
+            workImages.FirstOrDefault().IsRecent = true;
 
             var work = new Work
-            {
+            {   
                 Title = request.Title,
                 Description = request.Description,
                 Price = request.Price,
                 CategoryId = request.CategoryId,
-                WorkImages = workImages
+                WorkImages = workImages,
+                CardText = request.CardText,
+                ClassCategory= request.ClassCategory
+                
             };
             await _context.Works.AddAsync(work);
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task EditAsync(Work work, WorkEditVM request)
+        {
+            if (request.EditImages != null && request.EditImages.Count > 0)
+            {
+                string folderPath = Path.Combine(_env.WebRootPath, "assets", "img");
+
+                foreach (var existingImage in work.WorkImages)
+                {
+                    string oldImagePath = Path.Combine(folderPath, existingImage.Name);
+                    if (System.IO.File.Exists(oldImagePath))
+                    {
+                        System.IO.File.Delete(oldImagePath);
+                    }
+                }
+
+                _context.WorkImages.RemoveRange(work.WorkImages);
+
+                List<WorkImage> newImages = new();
+
+                foreach (var item in request.EditImages)
+                {
+                    string fileExtension = Path.GetExtension(item.FileName);
+                    string fileName = Guid.NewGuid().ToString() + fileExtension;
+                    string filePath = Path.Combine(folderPath, fileName);
+
+                    using FileStream stream = new(filePath, FileMode.Create);
+                    await item.CopyToAsync(stream);
+
+                    newImages.Add(new WorkImage
+                    {
+                        Name = fileName
+                    });
+                }
+
+
+                var firstImage = newImages.FirstOrDefault();
+                if (firstImage != null)
+                {
+                    firstImage.IsMain = true;
+                    firstImage.IsRecent = true;
+                }
+
+                work.WorkImages = newImages;
+            }
+            work.Title = request.Title;
+            work.Description = request.Description;
+            work.Price = request.Price;
+            work.CategoryId = request.CategoryId;
+            work.CardText = request.CardText;
+            work.ClassCategory = request.ClassCategory;
+
+
             await _context.SaveChangesAsync();
         }
 

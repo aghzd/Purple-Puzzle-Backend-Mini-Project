@@ -9,9 +9,33 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
     public class AboutService:IAboutService
     {
         private readonly AppDbContext _context;
-        public AboutService(AppDbContext context)
+        private readonly IWebHostEnvironment _env;
+        public AboutService(AppDbContext context, IWebHostEnvironment env)
         {
             _context = context;
+            _env = env;
+        }
+
+
+        public async Task CreateAsync(AboutUsCreateVM request)
+        {
+            string fileExtension = Path.GetExtension(request.Image.FileName);
+            string fileName = Guid.NewGuid().ToString() + fileExtension;
+            string filePath = Path.Combine(_env.WebRootPath, "assets", "img", fileName);
+
+            using (FileStream stream = new(filePath, FileMode.Create))
+            {
+                await request.Image.CopyToAsync(stream);
+            }
+
+            var about = new AboutUs
+            {
+                Description = request.Description,
+                Image = fileName
+            };
+
+            await _context.AboutUs.AddAsync(about);
+            await _context.SaveChangesAsync();
         }
 
         public async Task<IEnumerable<AboutUsVM>> GetAllAsync()

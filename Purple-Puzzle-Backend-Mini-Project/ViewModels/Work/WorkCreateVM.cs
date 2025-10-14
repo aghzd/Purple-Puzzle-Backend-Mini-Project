@@ -11,7 +11,9 @@ namespace Purple_Puzzle_Backend_Mini_Project.ViewModels.Work
         [Required]
         public int Price { get; set; }
         [Required]
-        public List<IFormFile> Images { get; set; }
+        public List<IFormFile> Images { get; set; } 
+        public string CardText { get; set; }
+        public string ClassCategory { get; set; }
         public int CategoryId { get; set; }
     }
 }
