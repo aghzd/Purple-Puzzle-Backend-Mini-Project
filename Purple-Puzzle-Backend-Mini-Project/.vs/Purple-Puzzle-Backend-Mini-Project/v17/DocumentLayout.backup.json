@@ -7,24 +7,20 @@
       "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\wwwroot\\assets\\js\\basket.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:wwwroot\\assets\\js\\basket.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\views\\basket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:views\\basket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|c:\\users\\user\\desktop\\pb104\\mvc\\purple-puzzle-backend-mini-project\\purple-puzzle-backend-mini-project\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8C3BC2AA-847C-49E9-95A7-CE3BF8299DBE}|Purple-Puzzle-Backend-Mini-Project.csproj|solutionrelative:viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,6 +33,45 @@
           "SelectedChildIndex": 6,
           "Children": [
             {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T06:22:17.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SliderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\SliderController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Areas\\Admin\\Controllers\\SliderController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\SliderController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA4wA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:22:09.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "basket.js",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\basket.js",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\js\\basket.js",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\wwwroot\\assets\\js\\basket.js",
+              "RelativeToolTip": "wwwroot\\assets\\js\\basket.js",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-14T05:53:24.96Z",
+              "EditorCaption": ""
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             },
@@ -46,54 +81,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Views\\Basket\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Basket\\Index.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Views\\Basket\\Index.cshtml",
               "RelativeToolTip": "Views\\Basket\\Index.cshtml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-13T21:20:57.296Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Views\\Shared\\Components\\Header\\Default.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\Components\\Header\\Default.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Views\\Shared\\Components\\Header\\Default.cshtml",
-              "RelativeToolTip": "Views\\Shared\\Components\\Header\\Default.cshtml",
-              "ViewState": "AgIAACgAAAAAamZmZmYEwDcAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-13T19:52:44.419Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAKIAAAAAAAAAAAAAAMIAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-13T19:52:34.334Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwCMAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T19:52:14.635Z",
+              "WhenOpened": "2025-10-14T05:35:39.819Z",
               "EditorCaption": ""
             },
             {
@@ -104,22 +100,9 @@
               "RelativeDocumentMoniker": "Controllers\\BasketController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\Controllers\\BasketController.cs",
               "RelativeToolTip": "Controllers\\BasketController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCQAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T18:40:37.409Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HeaderViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\ViewComponents\\HeaderViewComponent.cs",
-              "RelativeDocumentMoniker": "ViewComponents\\HeaderViewComponent.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\MVC\\Purple-Puzzle-Backend-Mini-Project\\Purple-Puzzle-Backend-Mini-Project\\ViewComponents\\HeaderViewComponent.cs",
-              "RelativeToolTip": "ViewComponents\\HeaderViewComponent.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBQAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T19:26:57.284Z",
+              "WhenOpened": "2025-10-14T05:35:36.186Z",
               "EditorCaption": ""
             }
           ]

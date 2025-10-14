@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Purple-Puzzle-Backend-Mini-Project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf41b2cd72e7bd4f4e04f33ce56ab0e798c2b684")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e929bf1f59ca7acc5c7c332fa20120ca2479e2e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Purple-Puzzle-Backend-Mini-Project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Purple-Puzzle-Backend-Mini-Project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

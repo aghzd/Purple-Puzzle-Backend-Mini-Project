@@ -26,3 +26,4 @@ deleteSliderBtns.forEach(btn => {
 });
 
 
+

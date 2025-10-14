@@ -38,6 +38,7 @@ builder.Services.AddScoped<IWorkService, WorkService>();
 builder.Services.AddScoped<IAboutService, AboutService>();
 builder.Services.AddScoped<ITeamService, TeamService>();
 builder.Services.AddScoped<IOurPartnerService, OurPartnerService>();
+builder.Services.AddScoped<IWorkService, WorkService>();
 
 
 

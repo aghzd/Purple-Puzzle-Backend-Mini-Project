@@ -2,16 +2,17 @@
 using Microsoft.EntityFrameworkCore;
 using Newtonsoft.Json;
 using Purple_Puzzle_Backend_Mini_Project.Data;
+using Purple_Puzzle_Backend_Mini_Project.Services.Interfaces;
 using Purple_Puzzle_Backend_Mini_Project.ViewModels;
 
 namespace Purple_Puzzle_Backend_Mini_Project.Controllers
 {
     public class BasketController : Controller
     {
-        private readonly AppDbContext _context;
-        public BasketController(AppDbContext context)
+        private readonly IWorkService _workService;
+        public BasketController(IWorkService workService)
         {
-            _context = context;
+            _workService = workService;
         }
 
         public async Task<IActionResult> Index()
@@ -29,9 +30,8 @@ namespace Purple_Puzzle_Backend_Mini_Project.Controllers
             List<BasketItemVM> basketItems = [];
             foreach (var basketData in basketDatas)
             {
-                var dbWork = await _context.Works.Include(m => m.Category)
-                    .Include(m => m.WorkImages).FirstOrDefaultAsync(m => m.Id == basketData.WorkId);   
-                                                                                                               
+                var dbWork = await _workService.GetByIdAsync(basketData.WorkId);
+                
                 if (dbWork == null)
                 {
                     return NotFound();
@@ -56,5 +56,23 @@ namespace Purple_Puzzle_Backend_Mini_Project.Controllers
             return View(response);
         }
 
+
+        [HttpPost]
+        public IActionResult Delete(int id)
+        {
+            var basketCookie = Request.Cookies["basket"];
+            if (basketCookie == null) return NotFound();
+
+            var basketDatas = JsonConvert.DeserializeObject<List<BasketVM>>(basketCookie);
+            var itemToRemove = basketDatas.FirstOrDefault(x => x.WorkId == id);
+            if (itemToRemove == null) return NotFound();
+
+            basketDatas.Remove(itemToRemove);
+
+            var updatedCookie = JsonConvert.SerializeObject(basketDatas);
+            Response.Cookies.Append("basket", updatedCookie, new CookieOptions());
+
+            return Ok();
+        }
     }
 }

@@ -23,4 +23,34 @@ $(document).ready(function () {
                 })
         });
     });
+
+
+
+    //Delete Basket item
+
+    let deleteBasketBtns = document.querySelectorAll(".delete-basket-btn");
+
+    deleteBasketBtns.forEach(btn => {
+        btn.addEventListener("click", function () {
+            let id = parseInt(this.getAttribute("data-id"));
+            fetch(`/basket/delete/${id}`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            })
+                .then(response => {
+                    if (response.ok) {
+                        const row = btn.closest("tr");
+                        row.remove();
+
+                        location.reload(); 
+                    } else {
+                        alert("Silinmə zamanı xəta baş verdi.");
+                    }
+                });
+        });
+    });
+
+
 })

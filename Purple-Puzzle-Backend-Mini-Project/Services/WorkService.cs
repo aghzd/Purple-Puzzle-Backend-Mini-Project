@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using NuGet.Protocol;
 using Purple_Puzzle_Backend_Mini_Project.Data;
+using Purple_Puzzle_Backend_Mini_Project.Models;
 using Purple_Puzzle_Backend_Mini_Project.Services.Interfaces;
 using Purple_Puzzle_Backend_Mini_Project.ViewModels.Work;
 
@@ -47,6 +48,12 @@ namespace Purple_Puzzle_Backend_Mini_Project.Services
             if (take is null)
                 return recentWorks;
             return recentWorks.OrderByDescending(w => w.Id).Take(take.Value);
+        }
+
+        public async Task<Work> GetByIdAsync(int id)
+        {
+            return await _context.Works.Include(w=>w.Category)
+                .Include(w=>w.WorkImages).FirstOrDefaultAsync(w => w.Id == id);
         }
     }
 }

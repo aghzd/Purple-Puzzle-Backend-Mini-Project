@@ -1,7 +1,7 @@
 ﻿"use-strict";
 
 
-//deleteo ourPartnerBtn
+//delete ourPartnerBtn
 let deleteOurPartnerBtns = document.querySelectorAll(".delete-ourpartner-btn");
 
 deleteOurPartnerBtns.forEach(btn => {
